@@ -1,0 +1,10 @@
+{
+  "version": "0.1.0",
+  "publishedAt": "2026-12-03",
+  "notes": "示例：首个公开版本。上传安装包后，把本文件改为 releases.json 一起传到 OSS 根目录。",
+  "installer": {
+    "filename": "DeskEnglish_0.1.0_x64-setup.exe",
+    "size": 0,
+    "sha256": ""
+  }
+}
